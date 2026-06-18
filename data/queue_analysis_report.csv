@@ -1,0 +1,5 @@
+Patient_Category,Number_of_Patients,Average_Waiting_Time
+High Priority,606,93.92
+Critical,443,90.81
+Moderate,353,95.06
+Normal,98,86.74

@@ -1,0 +1,6 @@
+Metric,Value
+Busiest Hour,6:00
+Patients in Busiest Hour,75
+Least Busy Hour,18:00
+Patients in Least Busy Hour,48
+Average Patients Per Hour,62.5
